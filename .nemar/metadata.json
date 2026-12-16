@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Task-SEEG recordings from epilepsy patients performing a visual working memory task (Tian, Figshare 32189838)",
-  "description": "Stereo-electroencephalography (SEEG) recordings from seven patients with drug-resistant epilepsy performing a visual working memory task. Depth electrodes were placed solely for clinical evaluation, and continuous 2048 Hz recordings are provided in BIDS iEEG format. The data support investigation of the neural mechanisms of working memory, including hippocampal and frontal eye field activity.",
-  "methods_description": "Intracranial multi-contact depth electrodes (8-16 contacts) were stereotactically implanted with robotic assistance. Signals were recorded with a Nicolet EEG amplifier at 2048 Hz, using a white matter online reference selected by the clinical team. Participants performed a visual working memory task.",
+  "description": "Stereo-electroencephalography (SEEG) recordings from seven patients with drug-resistant epilepsy performing a visual working memory task. Depth electrodes were placed solely for clinical evaluation, and data were sampled at 2048 Hz. The dataset was collected to investigate neural mechanisms of working memory in the human brain, and is provided in BIDS iEEG format without event files or electrode coordinates.",
+  "methods_description": "SEEG was recorded with multi-contact depth electrodes (8-16 contacts, 0.8 mm diameter, 1.5 mm spacing) implanted stereotactically with robotic assistance. Signals were acquired with a Nicolet EEG amplifier at 2048 Hz, referenced to a white matter site chosen by the clinical team. Participants performed a visual working memory task.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,16 +11,16 @@
   },
   "keywords": [
     {
-      "term": "stereo-electroencephalography"
-    },
-    {
       "term": "SEEG"
     },
     {
       "term": "intracranial EEG"
     },
     {
-      "term": "working memory"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
       "term": "Epilepsy",
@@ -73,10 +73,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c67d7a2449ddb1bccbe08931574848a520aaf5508716cbfa011e4d994a08a861"
+  "source_hash": "689ed693e7ef928748a2baa0496c15931932d77aad423583c74bd6e90c4dbb99"
 }
